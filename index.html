@@ -61,9 +61,9 @@ button:disabled{opacity:.55;cursor:not-allowed}
 .icon-btn{border:none!important;background:none;font-size:1.1rem;width:44px;min-height:44px;height:44px;padding:0!important;color:#fff}
 
 /* ---------- כותרת ---------- */
-.header{background:#000;color:#fff;padding:14px 20px 18px;display:flex;flex-direction:column}
+.header{background:#000;color:#fff;padding:10px 16px 12px;display:flex;flex-direction:column}
 .header.locked-header{background:var(--muted)}
-.header h1{font-size:2rem;font-weight:800;text-align:right;margin:2px 0 12px;line-height:1.1}
+.header h1{font-size:1.45rem;font-weight:800;text-align:right;margin:2px 0 8px;line-height:1.15}
 .user-bar{order:-1;display:flex;justify-content:flex-start;align-items:center;gap:6px;flex-wrap:wrap;font-size:.85rem}
 .user-bar button{width:auto;min-height:44px;background:none;border:1px solid #fff;color:#fff;padding:0 14px;border-radius:999px;font-size:.8rem;font-weight:600}
 #userLabel{cursor:pointer;font-weight:600;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(255,255,255,.45);margin-inline-end:auto}
@@ -71,17 +71,17 @@ button:disabled{opacity:.55;cursor:not-allowed}
 .balance-pill.debt{color:#FCA5A5}
 .gear-wrap{position:relative;display:inline-flex;align-items:center}
 .gear-badge{position:absolute;top:2px;left:2px;min-width:18px;height:18px;padding:0 5px;border-radius:999px;background:var(--danger);color:#fff;font-size:.65rem;font-weight:700;line-height:18px;text-align:center;pointer-events:none}
-.status-row{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-start}
-.status-pill{display:inline-flex;align-items:center;gap:4px;font-size:.8rem;font-weight:600;padding:4px 11px;border:1px solid currentColor;border-radius:999px;background:none}
+.status-row{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-start}
+.status-pill{display:inline-flex;align-items:center;gap:3px;font-size:.75rem;font-weight:600;padding:3px 9px;border:1px solid currentColor;border-radius:999px;background:none}
 .status-pill.open,.status-pill.auto-open{color:var(--ac)}
 .status-pill.closed,.status-pill.muted{color:#D4D4D8}
 
 /* ---------- תוכן ---------- */
-.container{padding:10px 16px 20px;max-width:480px;margin:0 auto}
-.card{background:transparent;padding:0;margin-bottom:10px}
+.container{padding:8px 14px 16px;max-width:480px;margin:0 auto}
+.card{background:transparent;padding:0;margin-bottom:6px}
 .card#promoteBox{background:var(--card);padding:12px 16px}
-.card-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:8px;flex-wrap:wrap}
-.card-head h3{font-size:1.06rem;font-weight:800}
+.card-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;gap:6px;flex-wrap:wrap}
+.card-head h3{font-size:.95rem;font-weight:800}
 .title-side{display:flex;align-items:center;gap:6px}
 .actions{display:flex;gap:6px;flex-wrap:wrap}
 #mainList,#waitList{background:var(--card);padding:4px 16px}
@@ -91,16 +91,16 @@ button:disabled{opacity:.55;cursor:not-allowed}
 .success{background:#000;color:#fff}
 .error{background:var(--danger);color:#fff}
 
-.counter{background:var(--card);padding:12px;text-align:center;margin-bottom:8px}
-.counter-num{font-size:3.2rem;font-weight:800;line-height:1;color:var(--ac-text)}
-.counter-num span{font-size:1.5rem;color:var(--muted)}
-.counter-sub{font-size:.88rem;margin-top:6px;color:var(--muted)}
-.reg-row{display:flex;gap:10px;margin-bottom:10px}
-.reg-row .btn-sm{min-height:52px;font-size:1rem}
+.counter{background:var(--card);padding:8px;text-align:center;margin-bottom:6px}
+.counter-num{font-size:2.5rem;font-weight:800;line-height:1;color:var(--ac-text)}
+.counter-num span{font-size:1.2rem;color:var(--muted)}
+.counter-sub{font-size:.8rem;margin-top:4px;color:var(--muted)}
+.reg-row{display:flex;gap:8px;margin-bottom:6px}
+.reg-row .btn-sm{min-height:46px;font-size:.95rem}
 #btnReg{flex:2}
 #btnFriend{flex:1;background:transparent;color:#000;border:2px solid var(--ac)}
 
-.my-status{background:var(--ac);color:#000;padding:14px 20px;margin:0 -16px 10px}
+.my-status{background:var(--ac);color:#000;padding:10px 16px;margin:0 -14px 6px}
 .my-status b{display:block;font-size:1.12rem;font-weight:800}
 .my-status small{display:block;font-size:.8rem;margin-top:2px}
 .my-status.wait{background:transparent;border:2px solid var(--ac);margin:0 0 10px;padding:12px 14px}
@@ -109,17 +109,22 @@ button:disabled{opacity:.55;cursor:not-allowed}
 .debt-banner button{width:auto;background:#000;color:#fff;padding:0 18px}
 
 /* ---------- רשימות ---------- */
-.list-item{display:flex;align-items:center;gap:8px;position:relative;padding:4px 0;min-height:44px;border-bottom:1px solid var(--line);font-size:.92rem}
+.list-item{display:flex;align-items:center;gap:6px;position:relative;padding:2px 0;min-height:34px;border-bottom:1px solid var(--line);font-size:.86rem}
 .list-item:last-child{border-bottom:none}
-.num{font-weight:800;color:var(--ac-text);min-width:18px;text-align:right;font-size:.9rem}
-.name{flex:1;min-width:0;text-align:right;font-weight:600}
+.list-item.is-self{background:rgba(255,106,0,.07)}
+.num{font-weight:800;color:var(--ac-text);min-width:16px;text-align:right;font-size:.84rem}
+.name{flex:1;min-width:0;text-align:right;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.row-actions{display:inline-flex;align-items:center;gap:3px;flex:none}
 .list-more{display:block;width:100%;text-align:center;padding:10px 8px;margin-top:2px;border:0;background:transparent;color:var(--ac-text);font:800 .85rem/1 "Rubik",sans-serif;cursor:pointer}
 .list-more:active{opacity:.7}
-.list-meta{font-size:.75rem;color:var(--muted);font-weight:600;margin:0 0 6px}
+.list-meta{font-size:.72rem;color:var(--muted);font-weight:600;margin:0 0 2px}
+.empty.compact{padding:8px 4px;font-size:.85rem;color:var(--muted)}
+.card-wait.collapsed-empty .card-head{display:none}
+.card-wait.collapsed-empty{margin-bottom:4px}
 .badge-pc,.badge-arrival,.badge-you,.badge-friend{display:inline-block;margin-inline-start:6px;padding:2px 9px;border:1px solid var(--muted);border-radius:999px;font-size:.75rem;font-weight:600;background:none;color:#000;vertical-align:middle}
 .badge-you{background:var(--ac);border-color:var(--ac)}
-.btn-minus{position:static;transform:none;flex:none;width:44px;height:44px;min-height:44px;padding:0;border:1.5px solid var(--line);background:transparent;color:var(--danger);font-size:1.5rem;font-weight:800;line-height:1}
-.btn-arrival{display:inline-flex;align-items:center;justify-content:center;flex:none;width:44px;height:44px;min-height:44px;padding:0;margin-inline-start:6px;border:1.5px solid var(--line);background:transparent;font-size:1.1rem;vertical-align:middle}
+.btn-minus{position:static;transform:none;flex:none;width:34px;height:34px;min-height:34px;padding:0;border:1.5px solid var(--line);background:transparent;color:var(--danger);font-size:1.25rem;font-weight:800;line-height:1}
+.btn-arrival{display:inline-flex;align-items:center;justify-content:center;flex:none;width:34px;height:34px;min-height:34px;padding:0;border:1.5px solid var(--line);background:transparent;font-size:1rem;vertical-align:middle}
 .wa-link{display:inline-block;margin-top:4px;font-size:.8rem;color:var(--ac-text);text-decoration:none;font-weight:600}
 
 /* ---------- תשלום ---------- */
@@ -1780,7 +1785,16 @@ function formatGameDateLabel(iso) {
   const s = String(iso || "").slice(0, 10);
   const p = s.split("-");
   if (p.length !== 3) return s;
-  return parseInt(p[2], 10) + "." + parseInt(p[1], 10) + "." + p[0];
+  const day = parseInt(p[2], 10);
+  const month = parseInt(p[1], 10);
+  let he = "";
+  try {
+    const utc = new Date(Date.UTC(Number(p[0]), Number(p[1]) - 1, Number(p[2]), 10, 0, 0));
+    const short = new Intl.DateTimeFormat("en-US", { timeZone: "Asia/Jerusalem", weekday: "short" }).format(utc);
+    const map = { Sun: "ראשון", Mon: "שני", Tue: "שלישי", Wed: "רביעי", Thu: "חמישי", Fri: "שישי", Sat: "שבת" };
+    he = map[short] || "";
+  } catch (e) {}
+  return (he ? he + " " : "") + day + "." + month;
 }
 
 function israelNowParts() {
@@ -1901,7 +1915,7 @@ function renderGameHeader() {
 
   const locked = isGameLocked(currentGame);
   const dateLabel = formatGameDateLabel(currentGame.game_date);
-  if (title) title.textContent = "הרשמה · " + dateLabel;
+  if (title) title.textContent = dateLabel;
   if (headerEl) headerEl.classList.toggle("locked-header", locked);
   const regOpen = !locked;
   const friendOpen = !locked && friendOpenNow();
@@ -2375,17 +2389,20 @@ function renderCollapsedLists() {
     var w = centeredWindow(main.length, selfIdx, MAIN_WIN);
     var slice = main.slice(w.start, w.end);
     var hidden = main.length - slice.length;
-    if (mainMeta) mainMeta.textContent = main.length + " רשומים · מציג " + (w.start + 1) + "–" + w.end;
+    if (mainMeta) mainMeta.textContent = "מציג " + (w.start + 1) + "–" + w.end + " מתוך " + main.length;
     html = slice.map(function (r, i) { return rowHtml(r, locked, w.start + i + 1); }).join("");
-    html += '<button type="button" class="list-more" onclick="toggleMainListExpand()">עוד ' + hidden + " ›</button>";
+    html += '<button type="button" class="list-more" onclick="toggleMainListExpand()">הצג את כולם</button>";
     $("mainList").innerHTML = html;
   }
 
   var waitMeta = $("waitListMeta");
+  var waitCard = document.querySelector(".card-wait");
   if (!wait.length) {
     if (waitMeta) waitMeta.textContent = "";
-    $("waitList").innerHTML = '<div class="empty">ריקה</div>';
+    if (waitCard) waitCard.classList.add("collapsed-empty");
+    $("waitList").innerHTML = '<div class="empty compact">רשימת המתנה · ריקה</div>';
   } else if (listWaitExpanded || wait.length <= WAIT_WIN) {
+    if (waitCard) waitCard.classList.remove("collapsed-empty");
     if (waitMeta) waitMeta.textContent = wait.length + " בהמתנה";
     html = wait.map(function (r, i) { return rowHtml(r, locked, i + 1); }).join("");
     if (wait.length > WAIT_WIN) {
@@ -2393,13 +2410,14 @@ function renderCollapsedLists() {
     }
     $("waitList").innerHTML = html;
   } else {
+    if (waitCard) waitCard.classList.remove("collapsed-empty");
     selfIdx = indexOfSelfInList(wait);
     w = centeredWindow(wait.length, selfIdx, WAIT_WIN);
     slice = wait.slice(w.start, w.end);
     hidden = wait.length - slice.length;
     if (waitMeta) waitMeta.textContent = wait.length + " בהמתנה · מציג " + (w.start + 1) + "–" + w.end;
     html = slice.map(function (r, i) { return rowHtml(r, locked, w.start + i + 1); }).join("");
-    html += '<button type="button" class="list-more" onclick="toggleWaitListExpand()">עוד ' + hidden + " ›</button>";
+    html += '<button type="button" class="list-more" onclick="toggleWaitListExpand()">הצג את כולם</button>";
     $("waitList").innerHTML = html;
   }
 }
@@ -2548,15 +2566,14 @@ function rowHtml(r, locked, displayNum) {
     : "";
   const badgePc = pendingConfirmBadgeHtml(r);
   const badgeArr = arrivalBadgeHtml(r);
-  const badgeYou = isSelf ? '<span class="badge-you">אתה</span>' : "";
   const badgeFriend = isMyFriend ? '<span class="badge-friend">חבר שלך</span>' : "";
-  const extraClass = cancelBtn ? " has-cancel-btn" : "";
+  const extraClass = (cancelBtn ? " has-cancel-btn" : "") + (isSelf ? " is-self" : "");
   const num = displayNum != null ? displayNum : (r.position || "");
   return (
     '<div class="list-item' + extraClass + '">' +
     '<span class="num">' + num + ".</span>" +
-    '<span class="name">' + escapeHtml(displayName(r)) + badgePc + badgeArr + badgeYou + badgeFriend + arrivalBtn + "</span>" +
-    cancelBtn +
+    '<span class="name">' + escapeHtml(displayName(r)) + badgePc + badgeArr + badgeFriend + "</span>" +
+    '<span class="row-actions">' + arrivalBtn + cancelBtn + "</span>" +
     "</div>"
   );
 }
